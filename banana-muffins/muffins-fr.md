@@ -8,7 +8,7 @@
 - 1 Cuillère à thé **bicarbonate de soude**
 - Un peu de sel **Salt** (entre ¼ et ¾ de cuillère à thé, ajuster selon préférence)
 ### Secs optionels
-- 5 Cuillère à table de **poudre de coco**
+- 5 Cuillère à table de **poudre de cacao**
 ### Non-secs
 - 3 **Bananes**
 - 1 gros **oeuf**
